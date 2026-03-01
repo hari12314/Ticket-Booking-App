@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🎫 TicketApp — Ticket Booking Application
 
 A full-stack ticket booking system built for the **Pinesphere Round 1 Assignment**.
@@ -234,3 +235,7 @@ cd frontend
 npm install
 npm run dev
 ```
+=======
+# Ticket-Booking-App
+A full-stack ticket booking system with FastAPI backend, React frontend, PostgreSQL database, and JWT-based authentication.
+>>>>>>> 1615043aad68e240bde8297c15acc966af0fa60c
